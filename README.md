@@ -31,24 +31,24 @@ Passionate **Software Developer** looking for opportunities to contribute to **r
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/phpMyAdmin-black?style=for-the-badge&logo=phpMyAdmin)
 
-
-## Build Tools
+## Frontend 
 
 ![Web](https://img.shields.io/badge/Web-black?style=for-the-badge&logo=google-chrome)
+![React](https://img.shields.io/badge/react-black?style=for-the-badge&logo=react)
+
+## Backend
+
+### NodeJS
 ![Node.js](https://img.shields.io/badge/Node.js-black?style=for-the-badge&logo=node.js)
 ![NPM](https://img.shields.io/badge/npm-black?style=for-the-badge&logo=npm)
 
-### Frontend 
-
-![React](https://img.shields.io/badge/react-black?style=for-the-badge&logo=react)
-
-### Backend
+### Java
+![Maven](https://img.shields.io/badge/Maven-black?style=for-the-badge&logo=Apache%20Maven)
+![Gradle](https://img.shields.io/badge/Gradle-black?style=for-the-badge&logo=Gradle)
 
 
 
-
-
-### Tool
+## Tools
 
 ![Git](https://img.shields.io/badge/Git-black?style=for-the-badge&logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
