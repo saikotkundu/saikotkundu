@@ -16,12 +16,16 @@ Passionate **Software Developer** looking for opportunities to contribute to **r
 ![GitHub Profile Views](https://komarev.com/ghpvc/?username=saikotkundu&color=282a36&style=for-the-badge)
 <!-- [![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UC2-bCyvAABEydL1Pd4N-Y3g?style=for-the-badge&logo=youtube)](https://www.youtube.com/@SaikotKunduOfficial) -->
 
-# Developing Stacks
+# Skills 
 
-### Langauges
+## Langauges
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-black?style=for-the-badge&logo=typescript)
+![Python](https://img.shields.io/badge/Python-black?style=for-the-badge&logo=Python)
 ![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
+![Java](https://img.shields.io/badge/java-black?style=for-the-badge&logo=java)
+![C++](https://img.shields.io/badge/c%2B%2B-black?style=for-the-badge&logo=C%2B%2B)
+
 
 ### Web
 
