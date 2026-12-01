@@ -83,7 +83,7 @@ Passionate **Software Developer** looking for opportunities to contribute to **r
 
 Moderate practice of Data Structures and Algorithms is undertaken to sharpen problem-solving skills for technical interviews. Listed Skills.
 
-![Java](https://img.shields.io/badge/Java-black?style=for-the-badge&logo=Java)
+![C++](https://img.shields.io/badge/c%2B%2B-black?style=for-the-badge&logo=C%2B%2B)
 ![Leetcode](https://img.shields.io/badge/Leetcode-black?style=for-the-badge&logo=leetcode)
 
 # Research Work
