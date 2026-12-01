@@ -5,7 +5,7 @@
 📍 **Dhaka** · **Bangladesh**
 
 <!-- title -->
-💻 **Software Developer** |🌐 **Web** |🔗 **Full-Stack** |🚀 **Backend & API**
+💻 **AI-Assisted Software Development** |🌐 **Web** |🔗 **Full-Stack** |🚀 **Backend & API**
 
 Passionate **Software Developer** looking for opportunities to contribute to **real-world software systems** while continuously improving my skills in **backend**, **API**, and **full-stack development**. My interests involve writing **maintainable and clean code**, grasping the **SDLC**, understanding **system design fundamentals** and **API security**, and exploring modern **full-stack AI engineering** practices, including **agentic workflows**, **context engineering**, and **AI-assisted software development**.
 
@@ -108,7 +108,7 @@ Moderate practice of Data Structures and Algorithms is undertaken to sharpen pro
 
 # Connect
 
-[![LinkedIn](https://img.shields.io/badge/Linkedin-black?style=for-the-badge&logo=INSPIRE)](https://www.linkedin.com/in/saikotkundu/)
+[![LinkedIn](https://img.shields.io/badge/Linkedin-black?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/saikotkundu/)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saikotkundu)
 [![Discord](https://img.shields.io/discord/1521939986545381427?style=for-the-badge&logo=discord)](https://discord.com/users/942107287206625311)
 [![Reddit](https://img.shields.io/reddit/user-karma/combined/Opening_Task5490?style=for-the-badge&logo=reddit)](https://www.reddit.com/user/Opening_Task5490/)
