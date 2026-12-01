@@ -2,10 +2,10 @@
 # Hi 👋, This is Mr. Kundu
 
 <!-- location -->
-📍 **Dhaka** · **Bangladesh** 
+📍 **Dhaka** · **Bangladesh**
 
 <!-- title -->
-💻 **Software Developer** |🌐 **Web** |🔗 **Full-Stack** |🚀 **Backend & API** 
+💻 **Software Developer** |🌐 **Web** |🔗 **Full-Stack** |🚀 **Backend & API**
 
 Passionate **Software Developer** looking for opportunities to contribute to **real-world software systems** while continuously improving my skills in **backend**, **API**, and **full-stack development**. My interests involve writing **maintainable and clean code**, grasping the **SDLC**, understanding **system design fundamentals** and **API security**, and exploring modern **full-stack AI engineering** practices, including **agentic workflows**, **context engineering**, and **AI-assisted software development**.
 
@@ -16,7 +16,7 @@ Passionate **Software Developer** looking for opportunities to contribute to **r
 ![GitHub Profile Views](https://komarev.com/ghpvc/?username=saikotkundu&color=282a36&style=for-the-badge)
 <!-- [![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UC2-bCyvAABEydL1Pd4N-Y3g?style=for-the-badge&logo=youtube)](https://www.youtube.com/@SaikotKunduOfficial) -->
 
-# Skills 
+# Skills
 
 ## Langauges
 
@@ -31,20 +31,22 @@ Passionate **Software Developer** looking for opportunities to contribute to **r
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/phpMyAdmin-black?style=for-the-badge&logo=phpMyAdmin)
 
-## Frontend 
+## Frontend
 
 ![Web](https://img.shields.io/badge/Web-black?style=for-the-badge&logo=google-chrome)
 ![React](https://img.shields.io/badge/react-black?style=for-the-badge&logo=react)
 
 ## Backend
 
-### NodeJS 
+### NodeJS
+
 ![Node.js](https://img.shields.io/badge/Node.js-black?style=for-the-badge&logo=node.js)
 ![NPM](https://img.shields.io/badge/npm-black?style=for-the-badge&logo=npm)
 ![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=Express)
 ![NestJS](https://img.shields.io/badge/NestJS-black?style=for-the-badge&logo=NestJS)
 
 ### Java
+
 ![Maven](https://img.shields.io/badge/Maven-black?style=for-the-badge&logo=Apache%20Maven)
 ![Gradle](https://img.shields.io/badge/Gradle-black?style=for-the-badge&logo=Gradle)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-black?style=for-the-badge&logo=Spring%20Boot)
@@ -92,13 +94,13 @@ Moderate practice of Data Structures and Algorithms is undertaken to sharpen pro
   <summary>Research No. 1 (Undergrad Thesis)</summary>
   <h3>Research on analyzing risk factors for CVD using machine learning is being conducted. Listed Skills.</h3>
 
-![Jupyter Notebook](https://img.shields.io/badge/Notebook-black?style=for-the-badge&logo=jupyter)
-![Kaggle](https://img.shields.io/badge/Kaggle-black?style=for-the-badge&logo=kaggle)
-![Python](https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python)
-![Numpy](https://img.shields.io/badge/Numpy-black?style=for-the-badge&logo=numpy)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-black?style=for-the-badge&logo=Matplotlib)
-![Scikit](https://img.shields.io/badge/Scikit-black?style=for-the-badge&logo=Scikitlearn)
-![ML](https://img.shields.io/badge/ML-black?style=for-the-badge&logo=ML)
+  ![Python](https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python)
+  ![Jupyter Notebook](https://img.shields.io/badge/Notebook-black?style=for-the-badge&logo=jupyter)
+  ![Kaggle](https://img.shields.io/badge/Kaggle-black?style=for-the-badge&logo=kaggle)
+  ![Numpy](https://img.shields.io/badge/Numpy-black?style=for-the-badge&logo=numpy)
+  ![Matplotlib](https://img.shields.io/badge/Matplotlib-black?style=for-the-badge&logo=Matplotlib)
+  ![Scikit](https://img.shields.io/badge/Scikit-black?style=for-the-badge&logo=Scikitlearn)
+  ![ML](https://img.shields.io/badge/ML-black?style=for-the-badge&logo=ML)
 
 - Look at: [Repo Link](https://github.com/saikotkundu/Thesis.git)
 
@@ -131,8 +133,5 @@ Moderate practice of Data Structures and Algorithms is undertaken to sharpen pro
 Visuals powered by
 
 - **[Shields.io](https://shields.io/)**
-- **[Simple Icons](https://simpleicons.org/)** 
-- **[antonkomarev](https://github.com/antonkomarev/github-profile-views-counter)** 
-
-
-
+- **[Simple Icons](https://simpleicons.org/)**
+- **[antonkomarev](https://github.com/antonkomarev/github-profile-views-counter)**
