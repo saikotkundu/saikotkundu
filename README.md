@@ -38,15 +38,17 @@ Passionate **Software Developer** looking for opportunities to contribute to **r
 
 ## Backend
 
-### NodeJS
+### NodeJS 
 ![Node.js](https://img.shields.io/badge/Node.js-black?style=for-the-badge&logo=node.js)
 ![NPM](https://img.shields.io/badge/npm-black?style=for-the-badge&logo=npm)
+![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=Express)
+![NestJS](https://img.shields.io/badge/NestJS-black?style=for-the-badge&logo=NestJS)
 
 ### Java
 ![Maven](https://img.shields.io/badge/Maven-black?style=for-the-badge&logo=Apache%20Maven)
 ![Gradle](https://img.shields.io/badge/Gradle-black?style=for-the-badge&logo=Gradle)
-
-
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-black?style=for-the-badge&logo=Spring%20Boot)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-black?style=for-the-badge&logo=Spring%20Security)
 
 ## Tools
 
@@ -57,7 +59,7 @@ Passionate **Software Developer** looking for opportunities to contribute to **r
 ![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-black?style=for-the-badge&logo=ubuntu)
 
-### Agentic Workflow
+## Agentic Workflow
 
 ![Claude](https://img.shields.io/badge/claude-black?style=for-the-badge&logo=claude)
 ![Cursor](https://img.shields.io/badge/cursor-black?style=for-the-badge&logo=cursor)
