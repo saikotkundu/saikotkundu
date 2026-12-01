@@ -13,7 +13,7 @@ Passionate **Software Developer** looking for opportunities to contribute to **r
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=note)](https://saikotkundu.github.io/)
 [![GitHub followers](https://img.shields.io/github/followers/saikotkundu?style=for-the-badge&logo=github)](https://github.com/saikotkundu)
-[![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UC2-bCyvAABEydL1Pd4N-Y3g?style=for-the-badge&logo=youtube)](https://www.youtube.com/@SaikotKunduOfficial)
+<!-- [![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UC2-bCyvAABEydL1Pd4N-Y3g?style=for-the-badge&logo=youtube)](https://www.youtube.com/@SaikotKunduOfficial) -->
 ![GitHub Profile Views](https://komarev.com/ghpvc/?username=saikotkundu&color=282a36&style=for-the-badge)
 
 # Developing Stacks
