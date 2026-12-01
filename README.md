@@ -25,13 +25,14 @@ Passionate **Software Developer** looking for opportunities to contribute to **r
 ![Java](https://img.shields.io/badge/java-black?style=for-the-badge&logo=java)
 ![C++](https://img.shields.io/badge/c%2B%2B-black?style=for-the-badge&logo=C%2B%2B)
 
-### Database
+## Database
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-black?style=for-the-badge&logo=mongodb)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue?style=for-the-badge&logo=postgresql&logoColor=white)
+![Static Badge](https://img.shields.io/badge/phpMyAdmin-black?style=for-the-badge&logo=phpMyAdmin)
 
 
-### Web
+## Build Tools
 
 ![Web](https://img.shields.io/badge/Web-black?style=for-the-badge&logo=google-chrome)
 ![Node.js](https://img.shields.io/badge/Node.js-black?style=for-the-badge&logo=node.js)
