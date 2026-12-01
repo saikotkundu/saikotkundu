@@ -108,9 +108,8 @@ Moderate practice of Data Structures and Algorithms is undertaken to sharpen pro
 
 # Connect
 
-[![LinkedIn](https://img.shields.io/badge/Linkedin-black?style=for-the-badge&logo=INSPIRE)
+[![LinkedIn](https://img.shields.io/badge/Linkedin-black?style=for-the-badge&logo=INSPIRE)](https://www.linkedin.com/in/saikotkundu/)
 [![GitHub](https://img.shields.io/badge/-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saikotkundu)
-](https://www.linkedin.com/in/saikotkundu/)
 [![Discord](https://img.shields.io/discord/1521939986545381427?style=for-the-badge&logo=discord)](https://discord.com/users/942107287206625311)
 [![Reddit](https://img.shields.io/reddit/user-karma/combined/Opening_Task5490?style=for-the-badge&logo=reddit)](https://www.reddit.com/user/Opening_Task5490/)
 [![Instagram](https://img.shields.io/badge/Instagram-black?style=for-the-badge&logo=instagram)](https://www.instagram.com/saikotkundu.swe/)
