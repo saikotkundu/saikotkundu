@@ -21,10 +21,14 @@ Passionate **Software Developer** looking for opportunities to contribute to **r
 ## Langauges
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-black?style=for-the-badge&logo=typescript)
-![Python](https://img.shields.io/badge/Python-black?style=for-the-badge&logo=Python)
 ![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
 ![Java](https://img.shields.io/badge/java-black?style=for-the-badge&logo=java)
 ![C++](https://img.shields.io/badge/c%2B%2B-black?style=for-the-badge&logo=C%2B%2B)
+
+### Database
+
+![MongoDB](https://img.shields.io/badge/MongoDB-black?style=for-the-badge&logo=mongodb)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue?style=for-the-badge&logo=postgresql&logoColor=white)
 
 
 ### Web
@@ -32,12 +36,6 @@ Passionate **Software Developer** looking for opportunities to contribute to **r
 ![Web](https://img.shields.io/badge/Web-black?style=for-the-badge&logo=google-chrome)
 ![Node.js](https://img.shields.io/badge/Node.js-black?style=for-the-badge&logo=node.js)
 ![NPM](https://img.shields.io/badge/npm-black?style=for-the-badge&logo=npm)
-
-
-### Database
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-black?style=for-the-badge&logo=mongodb)
 
 ### Frontend 
 
