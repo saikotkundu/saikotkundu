@@ -90,10 +90,12 @@ Moderate practice of Data Structures and Algorithms is undertaken to sharpen pro
 
 # Research Work
 
+<!-- research work 1 -->
 <details>
-  <summary>Research No. 1 (Undergrad Thesis)</summary>
-  <h3>Research on analyzing risk factors for CVD using machine learning is being conducted titled "A Multi-Method ML Approach for Identifying and Interpreting CVD Risk Factors". Listed skills are following</h3>
+  <h3>Research No. 1 (Undergrad Thesis)</h3>
+  <summary>Research on analyzing risk factors for CVD using machine learning is being conducted titled "A Multi-Method ML Approach for Identifying and Interpreting CVD Risk Factors". Listed skills are following</summary>
 
+<!-- skill set -->
   ![Python](https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python)
   ![Jupyter Notebook](https://img.shields.io/badge/Notebook-black?style=for-the-badge&logo=jupyter)
   ![Kaggle](https://img.shields.io/badge/Kaggle-black?style=for-the-badge&logo=kaggle)
