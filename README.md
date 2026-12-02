@@ -8,7 +8,7 @@
 💻 **AI-Assisted Software Development** |🌐 **Web** |🔗 **Full-Stack** |🚀 **Backend & API**
 
 <p style="text-align: justify;">
-  Passionate <b>Software Developer</b> looking for opportunities to contribute to **real-world software systems** while continuously improving my skills in **backend**, **API**, and **full-stack development**. My interests involve writing **maintainable and clean code**, grasping the **SDLC**, understanding **system design fundamentals** and **API security**, and exploring modern **full-stack AI engineering** practices, including **agentic workflows**, **context engineering**, and **AI-assisted software development**.
+  Passionate <b>Software Developer</b> looking for opportunities to contribute to <b>real-world software systems</b> while continuously improving my skills in <b>backend</b>, <b>API</b>, and <b>full-stack development</b>. My interests involve writing <b>maintainable and clean code</b>, grasping the <b>SDLC</b>, understanding <b>system design fundamentals</b> and <b>API security</b>, and exploring modern <b>full-stack AI engineering</b> practices, including <b>agentic workflows</b>, <b>context engineering</b>, and <b>AI-assisted software development</b>.
 </p>
 
 
